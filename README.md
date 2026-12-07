@@ -63,9 +63,9 @@ _Includes private-repo commits (counted, not exposed — file names and messages
 <!-- COMMIT-STATS:START -->
 | Metric | Count |
 |---|---|
-| Commits (last year, incl. private) | 867 |
-| — visible commits | 19 |
-| — restricted-repo commits | 848 |
+| Commits (last year, incl. private) | 871 |
+| — visible commits | 20 |
+| — restricted-repo commits | 851 |
 | Pull requests opened | 0 |
 | Issues opened | 0 |
 | Public repos | 28 |
@@ -79,8 +79,8 @@ _Commit volume per primary language, last 12 months — distinct from the byte-b
 <!-- COMMIT-LANG-STATS:START -->
 | Language | Commits | Share |
 |---|---|---|
-| Other | 18 | 94.7% |
-| Python | 1 | 5.3% |
+| Other | 19 | 95.0% |
+| Python | 1 | 5.0% |
 <!-- COMMIT-LANG-STATS:END -->
 
 ---
