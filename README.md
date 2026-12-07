@@ -18,7 +18,7 @@ I design and maintain production data pipelines — orchestration, ELT, and anal
 
 - **Orchestration** — Airflow DAGs with dynamic task mapping, deferrable sensors, and asset-based cross-DAG triggering
 - **ELT** — API-to-warehouse ingestion (Stripe, payment processors) landing to GCS and BigQuery
-- **Analytics engineering** — dbt models on BigQuery, incremental strategies, data quality checks
+- **Analytics engineering** — dbt models on BigQuery, incremental strategies, data quality checks, lookml and looker dashboards
 - **Cloud** — Google Cloud Platform (BigQuery, GCS, Cloud Composer/Astro)
 
 ---
